@@ -15,12 +15,11 @@ Desenvolvo sites com **Next.js e TypeScript** usando o **Claude Code** no dia a 
 
 ### 🛠️ Tecnologias
 
-**Linguagens:** TypeScript · JavaScript · Kotlin · HTML · CSS
-**Frameworks:** React · Next.js · Tailwind CSS · GSAP
-**Ferramentas:** Claude Code · Git e GitHub · VS Code · Cloudflare Workers (Wrangler)
-**Qualidade:** Vitest · Playwright · ESLint · acessibilidade (WCAG) · Lighthouse
-**Estudando agora:** Python · SQL
-
+- **Linguagens:** TypeScript · JavaScript · Kotlin · HTML · CSS
+- **Frameworks:** React · Next.js · Tailwind CSS · GSAP
+- **Ferramentas:** Claude Code · Git e GitHub · VS Code · Cloudflare Workers (Wrangler)
+- **Qualidade:** Vitest · Playwright · ESLint · acessibilidade (WCAG) · Lighthouse
+- **Estudando agora:** Python · SQL
 ### 🌎 Idiomas
 Espanhol (nativo) · Português (fluente) · Inglês (intermediário)
 
